@@ -1,16 +1,13 @@
-## Hi there 👋
+# Wemerson Dutra — Full-Stack Developer / Systems Analyst
 
-<!--
-**Shicknovz/Shicknovz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer from Brasília, Brazil. I build web systems, APIs and healthcare/ERP integrations with Node.js, React and TypeScript.
 
-Here are some ideas to get you started:
+- Stack: JavaScript, TypeScript, Node.js, Express, React, React Native/Expo
+- Data: PostgreSQL, Oracle PL/SQL, SQL Server, MySQL, SQLite
+- Quality/DevOps: Jest, Supertest, Docker, GitHub Actions CI/CD, AWS, Azure, Cloudflare
+- Production projects: SISINT/QSIM hospital admissions system and Wemin TV
+- Languages: Portuguese native, English fluent, Spanish intermediate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Portfolio: https://shicknovz.github.io/
+LinkedIn: https://www.linkedin.com/in/wemerson-dutra-0bb833317
+Freelance: https://www.fiverr.com/shicknovz
